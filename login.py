@@ -1,1 +1,1 @@
-def login(): return true
+def login(user): return bool(user)
